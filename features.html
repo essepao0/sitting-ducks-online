@@ -49,6 +49,7 @@
       <li><a href="#coop">Split-screen co-op</a></li>
       <li><a href="#lives-counter">Lives counter</a></li>
       <li><a href="#vehicle-damage">Destructible vehicles</a></li>
+      <li><a href="#level-editor">Level editor</a></li>
       <li><a href="#boot">Quick boot</a></li>
     </ul>
     <strong>Online</strong>
@@ -148,6 +149,12 @@
   <p id="coop-screams">Screams in local co-op <span class="tag wip">testing</span>: frightened passers-by scream at random, with eight different voices; the farther they are from the view the quieter they get, down to silence at 24 metres. The Options page controls them. It needs the rebuilt disc image.</p>
   <p id="coop-colours">Character colours in local co-op <span class="tag wip">testing</span>: the L1 menu has two new rows, Colour 1 and Colour 2, with 22 choices each. For the duck and the penguin they are the body and the beak and feet, for the crocodile the skin and the inside of the mouth. Every player has their own pair, which stays the same when switching character and is stored with the outfit in the game save. It needs the rebuilt disc image.</p>
   <p id="coop-50fps">Smoother local co-op <span class="tag wip">testing</span>: the game no longer stops at 25 frames per second. In a test copy it reached about 45 with one view and 28 with four, up to the PAL maximum of 50, with the same running, jumping and driving speed.</p>
+  <div class="media"></div>
+
+  <h3 id="level-editor">Level editor <span class="tag wip">testing</span></h3>
+  <p>A separate program, opened in the browser on the player’s own computer, shows the whole town in 3D with a free camera. For now you can place eight pairs of glasses: pick one, click on the map, then move, rotate, resize and duplicate it, with undo and redo. Levels are saved as a small file that only contains what was added to the original town.</p>
+  <p>With the game open, “Prova nel gioco” (test in game) sends the level without a restart. Objects appear large, spinning and pulsing inside a glowing bubble, in five colours. Whoever touches them on foot wears them; the other players cannot pick them in the Style menu until they find them. “Piazza qui” places an object where a player stands, “Vai qui” moves a player there, and “Togli il livello dal gioco” removes the level again. The editor is in Italian for now.</p>
+  <p>Limits: split-screen co-op, up to 64 objects per level. Levels run inside the normal game: the original missions are still there, and saving the game also saves what you are wearing. It needs the updated patch and a single PCSX2 restart. Tested on a separate copy with simulated input and two players; live testing is still pending. Planned: a “Free Ducks” entry in the main menu, vehicles, weapons, potions, characters, missions and new terrain.</p>
   <div class="media"></div>
 
   <h3 id="boot">Quick boot <span class="tag ok">confirmed</span></h3>
