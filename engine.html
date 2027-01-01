@@ -61,6 +61,7 @@
   <table>
     <tr><th>What</th><th>Structure</th></tr>
     <tr><td>DPC/DPS containers</td><td>0x800 header (block size at 0x100), fixed blocks: count + resources [size, class CRC, name CRC…], 0xCD padding</td></tr>
+    <tr><td>Map nodes (<code>Node_Z</code>, PS2)</td><td><code>+0x10</code> parent, <code>+0x14</code> first child, <code>+0x18</code>/<code>+0x1C</code> siblings, <code>+0x20</code> object; the last 64 bytes are the absolute matrix. The story has 28,497 nodes: the whole map can be rebuilt from the files (checked on the files)</td></tr>
     <tr><td>Resource classes</td><td><code>Mesh_Z</code> ad3c6563, <code>Skin_Z</code> accc13d1, <code>Lod_Z</code> fe97bcec (Lod → Skin)</td></tr>
     <tr><td>PS2 geometry</td><td><code>Mesh_Z</code> holds only the header; vertices live in the <code>Skin_Z</code> as DMA/VIF <code>UNPACK V4-32</code> packets, 4 qwords per vertex (weights, flags, position, normal).
       Strip index lists are mixed in and must not be scaled: that was the cause of the "stretched" models.</td></tr>
